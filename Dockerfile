@@ -22,4 +22,4 @@ EXPOSE 3000
 
 CMD ["npm", "start"]
 
-LABEL org.opencontainers.image.source=https://github.com/timcappalli/smartrent-unlock
+LABEL org.opencontainers.image.source https://github.com/timcappalli/smartrent-unlock
