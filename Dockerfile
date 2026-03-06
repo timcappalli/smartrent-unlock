@@ -9,8 +9,7 @@ RUN npm ci --omit=dev
 COPY . .
 
 FROM node:20-alpine
-
-ENV NODE_ENV production
+ENV NODE_ENV=production
 
 USER node
 
